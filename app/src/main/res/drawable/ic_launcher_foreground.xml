@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+  <!-- Outer dashed ring approximation (r=41.13) -->
+  <path
+      android:fillColor="#00000000"
+      android:strokeColor="#26FFFFFF"
+      android:strokeWidth="0.5"
+      android:pathData="M12.867,54 A41.133,41.133 0 1,0 95.133,54 A41.133,41.133 0 1,0 12.867,54 Z"/>
+
+  <!-- Mid dashed ring approximation (r=35.86) -->
+  <path
+      android:fillColor="#00000000"
+      android:strokeColor="#40FFFFFF"
+      android:strokeWidth="0.5"
+      android:pathData="M18.141,54 A35.859,35.859 0 1,0 89.859,54 A35.859,35.859 0 1,0 18.141,54 Z"/>
+
+  <!-- Main white circle (r=31.64) -->
+  <path
+      android:fillColor="#FFFFFF"
+      android:pathData="M22.359,54 A31.641,31.641 0 1,0 85.641,54 A31.641,31.641 0 1,0 22.359,54 Z"/>
+
+  <!-- Waveform bars clipped to circle -->
+  <group>
+    <clip-path android:pathData="M22.359,54 A31.641,31.641 0 1,0 85.641,54 A31.641,31.641 0 1,0 22.359,54 Z"/>
+
+    <!-- Bar 1 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M23.625,49.781 h1.477 v8.438 h-1.477 Z"/>
+    <!-- Bar 2 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M27.422,46.617 h1.477 v14.766 h-1.477 Z"/>
+    <!-- Bar 3 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M31.219,48.727 h1.477 v10.547 h-1.477 Z"/>
+    <!-- Bar 4 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M35.016,43.453 h1.477 v21.094 h-1.477 Z"/>
+    <!-- Bar 5 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M38.813,41.344 h1.477 v25.313 h-1.477 Z"/>
+    <!-- Bar 6 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M42.610,38.180 h1.477 v31.641 h-1.477 Z"/>
+    <!-- Bar 7 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M46.407,41.344 h1.477 v25.313 h-1.477 Z"/>
+    <!-- Bar 8 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M50.203,44.508 h1.477 v18.984 h-1.477 Z"/>
+    <!-- Bar 9 (center) -->
+    <path android:fillColor="#0D0D0D" android:pathData="M54.000,38.180 h1.477 v31.641 h-1.477 Z"/>
+    <!-- Bar 10 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M57.797,44.508 h1.477 v18.984 h-1.477 Z"/>
+    <!-- Bar 11 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M61.594,41.344 h1.477 v25.313 h-1.477 Z"/>
+    <!-- Bar 12 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M65.391,38.180 h1.477 v31.641 h-1.477 Z"/>
+    <!-- Bar 13 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M69.188,41.344 h1.477 v25.313 h-1.477 Z"/>
+    <!-- Bar 14 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M72.985,43.453 h1.477 v21.094 h-1.477 Z"/>
+    <!-- Bar 15 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M76.782,48.727 h1.477 v10.547 h-1.477 Z"/>
+    <!-- Bar 16 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M80.578,46.617 h1.477 v14.766 h-1.477 Z"/>
+    <!-- Bar 17 -->
+    <path android:fillColor="#0D0D0D" android:pathData="M84.375,49.781 h1.477 v8.438 h-1.477 Z"/>
+  </group>
+</vector>
